@@ -44,3 +44,7 @@ LearnHarness still probes what you know, plans the topics and checks every step.
 ## Limits
 
 This plugin adds instructions alongside the app's own teaching method; it can't replace it. API v1 doesn't let a plugin create a session, so the paste step is manual.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
